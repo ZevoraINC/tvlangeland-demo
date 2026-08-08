@@ -128,7 +128,7 @@ em{font-style:normal;color:var(--lime-diep)}
 .agenda{background:var(--rood);padding:clamp(4.5rem,9vw,7.5rem) 0}
 .agenda .intro{color:#fbe4dc}
 .agenda-lijst{list-style:none;margin-top:clamp(2rem,4vw,3rem);border-top:2px solid rgba(244,239,228,.4)}
-.agenda-lijst li{display:grid;grid-template-columns:8rem 1fr 1.4fr;gap:1.4rem;align-items:baseline;padding:1.25rem .3rem;border-bottom:2px solid rgba(244,239,228,.25);color:var(--wit);transition:background .3s,padding-left .3s}
+.agenda-lijst li{display:grid;grid-template-columns:8rem 1fr 1.4fr;gap:1.4rem;align-items:baseline;padding:1.25rem .3rem;border-bottom:2px solid rgba(244,239,228,.25);color:var(--wit);transition:background .3s}
 .agenda-lijst li:hover{background:rgba(244,239,228,.08)}
 .ag-datum{font-family:'Anton',sans-serif;font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;color:var(--lime)}
 .ag-wat{font-weight:700;font-size:1.12rem}
